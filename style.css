@@ -203,7 +203,13 @@ nav a:hover {
 
 #projects {
     padding: 100px 8%;
-    background: #0d1423;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background: radial-gradient(
+        circle at top center,
+        rgba(0, 229, 255, 0.05),
+        transparent 65%
+    );
 }
 
 .projects-container {
@@ -226,21 +232,24 @@ nav a:hover {
 
 /* PROJECT CARD HOVER EFFECT */
 .project-card:hover {
-    border-color: #39ff88;
-    transform: translateY(-8px);
-    box-shadow: 0 0 25px rgba(57, 255, 136, 0.15);
+    border-color: #00e5ff;
+    transform: translateY(-10px) scale(1.01);
+    box-shadow: 0 15px 35px rgba(0, 229, 255, 0.18), 0 0 20px rgba(57, 255, 136, 0.08);
+    outline: 1px solid rgba(0, 229, 255, 0.15);
 }
 
 
 .project-info h3 {
     color: #00e5ff;
     font-size: 26px;
-    margin-bottom: 18px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 12px rgba(0, 229, 255, 0.02);
 }
 
 .project-info p {
     color: #b8c3d6;
     line-height: 1.8;
+    font-size: 15px;
     margin-bottom: 20px;
 }
 
@@ -267,8 +276,9 @@ nav a:hover {
 .project-info a:hover {
     background: #00e5ff;
     color: #080d18;
-    transform: translateY(-3px);
-    box-shadow: 0 5px 18px rgba(0, 229, 255, 0.3);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 229, 255, 0.35),
+    0 0 12px rgba(57, 255, 136, 0.2);
 }
 
 
@@ -317,6 +327,12 @@ nav a:hover {
 @media (max-width: 700px) {
     .services-container {
         grid-template-columns: 1fr;
+    }
+    .projects-container {
+        gap: 20px;
+    }
+    .project-card {
+        border-radius: 12px;
     }
 }
 
@@ -555,7 +571,7 @@ nav a.active {
 .reveal {
     opacity: 0;
     transform: translateY(30px);
-    transition: opacity 0.7s ease, transform 0.7s ease;
+    transition: opacity 0.9s ease, transform 0.9s ease;
 }
 .reveal.show {
     opacity: 1;
@@ -672,8 +688,11 @@ nav a.active {
     height: 240px;
     object-fit: cover;
     display: block;
+    border: 1px solid rgba(0, 229, 255, 0.25);
     border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 229, 255, 0.8);
     margin-bottom: 20px;
+    background: #0d1423;
     transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
@@ -732,4 +751,28 @@ nav a.active {
     background: #00e5ff;
     color: #080d18;
     transform: translateY(-3px);
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.45);
+}
+
+.projects-intro {
+    max-width: 700px;
+    margin: 15px auto 40px;
+    text-align: center;
+    color: #b8c3d6;
+    font-size: 16px;
+    line-height: 1.8;
+}
+.projects-intro::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 3px;
+    margin: 20px auto 0;
+    background: linear-gradient(
+        90deg,
+        #00e5ff,
+        #39ff88
+    );
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0, 229, 255, 0.4);
 }
