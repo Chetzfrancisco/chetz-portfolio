@@ -1,0 +1,239 @@
+/* POST ANALYZER PROJECT PAGE */
+/* GLOBAL BOX SIZING */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #080d18;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #0d1423;
+    padding: 25px 8%;
+    border-bottom: 1px solid #1b2940;
+}
+
+header h1 {
+    color: #00e5ff;
+    margin: 0;
+}
+
+header p {
+    color: #39ff88;
+    margin-bottom: 0;
+}
+
+#project-details {
+    max-width: 1000px;
+    margin: 80px auto;
+    padding: 40px;
+    text-align: center;
+}
+
+#project-details h2 {
+    color: #00e5ff;
+    font-size: 42px;
+}
+
+#project-details p {
+    color: #b8c3d6;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* PROJECT FEATURES */
+
+.project-features {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.project-features h2 {
+    color: #00e5ff;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: #111c30;
+    border: 1px solid #1b2940;
+    border-radius: 15px;
+    padding: 30px;
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    border-color: #39ff88;
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 229, 255, 0.15);
+}
+
+.feature-card h3 {
+    color: #39ff88;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #b8c3d6;
+    line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    #project-details {
+        margin: 40px auto;
+        padding: 20px;
+    }
+    #project-details h2 {
+        font-size: 32px;
+    }
+    .project-features {
+        padding: 20px;
+    }
+    .features-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .feature-card {
+        padding: 22px;
+    }
+    .details-preview {
+        height: 260px;
+        padding: 5px;
+        border-radius: 12px;
+        margin-bottom: 35px;
+    }
+}
+
+/* TECHNOLOGY STACK */
+.tech-stack {
+    margin: 60px auto;
+    text-align: center;
+}
+.tech-stack h2 {
+    color: #00e5ff;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+.tech-badges {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.tech-badges span {
+    background: #111c30;
+    color: #39ff88;
+    border: 1px solid #1b2940;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+.tech-badges span:hover {
+    border-color: #00e5ff;
+    color: #00e5ff;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 18px rgba(0, 229, 255, 0.2);
+}
+
+/* BACK TO PORTFOLIO */
+.back-to-portfolio {
+    margin: 60px auto 20px;
+    text-align: center;
+}
+.back-to-portfolio a {
+    display: inline-block;
+    color: #00e5ff;
+    text-decoration: none;
+    border: 1px solid #00e5ff;
+    padding: 13px 25px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+.back-to-portfolio:hover {
+    background: #00e5ff;
+    color: #080d18;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 229, 255, 0.3);
+}
+
+/* PROJECT LINKS */
+.project-links {
+    margin: 60px auto;
+    text-align: center;
+}
+.project-links h2 {
+    color: #00e5ff;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+.project-links a {
+    display: inline-block;
+    margin: 10px;
+    padding: 14px 28px;
+    background: #111c30;
+    color: #39ff88;
+    border: 1px solid #39ff88;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.project-links a:hover {
+    background: #39ff88;
+    color: #080d18;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(57, 255, 139, 0.25);
+}
+
+/* PROJECT FOOTER */
+.project-footer {
+    background: #0d1423;
+    border-top:  1px solid #1b2940;
+    padding: 30px 15px;
+    text-align: center;
+    margin-top: 80px;
+}
+.project-footer p {
+    color: #b8c3d6;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 8px 0;
+}
+.project-footer p:last-child {
+    color: #39ff88;
+}
+
+/* PROJECT PREVIEW IMAGE */
+.details-preview {
+    width: 100%;
+    max-width: 750px;
+    height: 450px;
+    object-fit: contain;
+    object-position: center;
+    padding: 10px;
+    display: block;
+    margin: 0 auto 50px;
+    background: #0d1423;
+    border-radius: 18px;
+    border: 1px solid #00e5ff;
+    box-shadow: 0 10px 35px rgba(0, 229, 255, 0.12);
+    transition: all 0.4s ease;
+}
+.details-preview:hover {
+    transform: scale(1.01);
+    box-shadow: 0 15px 40px rgba(0, 229, 255, 0.22);
+}
