@@ -776,3 +776,22 @@ nav a.active {
     border-radius: 10px;
     box-shadow: 0 0 12px rgba(0, 229, 255, 0.4);
 }
+
+/* PROJECT DETAILS BUTTON */
+.project-details-btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 13px 25px;
+    background: transparent;
+    color: #00e5ff;
+    border: 1px solid #00e5ff;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.project-details-btn:hover {
+    background: #00e5ff;
+    color: #080d18;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 229, 255, 0.25);
+}
